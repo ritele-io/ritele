@@ -39,6 +39,7 @@ body:
         - Health
         - Traces
         - Logs
+        - Investigate
         - Metrics
         - Components
         - Paths
