@@ -33,8 +33,9 @@ body:
     attributes:
       label: Area
       options:
+        - Dashboard
         - System map
-        - Boards
+        - My board and team boards
         - How it works
         - Health
         - Traces
